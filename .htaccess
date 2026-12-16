@@ -13,6 +13,11 @@ ErrorDocument 404 /404.html
   # Canonicalise www -> apex (GitHub Pages served the apex as primary)
   RewriteCond %{HTTP_HOST} ^www\.strategyverse\.in$ [NC]
   RewriteRule ^(.*)$ https://strategyverse.in/$1 [L,R=301]
+
+  # Services retired in the December 2026 repositioning
+  RewriteRule ^services/executive-personal-branding/?$ /services/pipeline-core/ [L,R=301]
+  RewriteRule ^services/communications-strategy/?$ /services/ [L,R=301]
+  RewriteRule ^services/crisis-communications/?$ /blog/crisis-communication-plan/ [L,R=301]
 </IfModule>
 
 # Gzip compression
